@@ -89,7 +89,7 @@ def complete_reg(request):
         data = json.loads(request.body)
         server = getServer()
         auth_data = server.register_complete(
-            request.session.get("fido2_state"), response=data
+            request.session.pop("fido2_state"), response=data
         )
         registration = RegistrationResponse.from_dict(data)
         attestation_object = registration.response.attestation_object

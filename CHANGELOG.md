@@ -1,6 +1,6 @@
 # Change Log
 
-## 3.2.1
+## 3.2.2
 * Fix: With a regression for CVE-2022-42731. Thanks for @DicksonWu654 for reporting.
 
 ## 3.2
